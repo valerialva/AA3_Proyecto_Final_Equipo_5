@@ -32,6 +32,10 @@ Sistema de reportes ciudadanos de contaminación por basura. A partir de una fot
 3. `03_lenguaje_lora.ipynb` → genera datos, entrena LoRA, evalúa y arma el informe. Lee `best.pt` y `resultados_vision/contaminacion_test_regla.csv` de la carpeta del cuaderno (en Colab, de `MyDrive/proyectoML-TACO`) y guarda el adaptador en `lora_ficha_basura/`. Tarda unos 5 min en entrenar y 30 a 40 min en evaluar con una GPU de 8 GB.
 4. `python demo_gradio.py` → abre la demostración en http://127.0.0.1:7860 con `best.pt` y `lora_ficha_basura/` de esta carpeta.
 
+## Video de la demostración
+
+[Demo en YouTube (2 min)](https://youtu.be/YpJ8t3e45vY): foto + queja → ficha JSON → informe, con `python demo_gradio.py`.
+
 ## Datos
 
 - **TACO** (Proença y Simões, 2020), espejo de Kaggle `kneroma/tacotrashdataset`. Anotaciones CC BY 4.0; las imágenes conservan la licencia de Flickr. No se incluyen en el repositorio; el cuaderno 01 las descarga y las prepara.
