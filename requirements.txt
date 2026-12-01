@@ -1,0 +1,11 @@
+ultralytics==8.4.162
+torch==2.11.0
+transformers
+peft
+accelerate
+gradio
+opencv-python
+numpy
+pandas
+matplotlib
+Pillow
