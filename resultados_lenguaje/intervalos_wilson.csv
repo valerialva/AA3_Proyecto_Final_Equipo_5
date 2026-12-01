@@ -1,0 +1,16 @@
+Configuración,Campo,Aciertos,n,IC95 inf,IC95 sup
+1.5B · prompt largo,fecha,77,100,0.678,0.842
+1.5B · prompt largo,lugar,100,100,0.963,1.0
+1.5B · prompt largo,porcentaje,90,100,0.826,0.945
+1.5B · prompt largo,comentario,14,100,0.085,0.221
+1.5B · prompt largo,urgencia,62,100,0.522,0.709
+0.5B · prompt corto,fecha,55,100,0.452,0.644
+0.5B · prompt corto,lugar,100,100,0.963,1.0
+0.5B · prompt corto,porcentaje,10,100,0.055,0.174
+0.5B · prompt corto,comentario,0,100,0.0,0.037
+0.5B · prompt corto,urgencia,0,100,0.0,0.037
+0.5B + LoRA · prompt corto,fecha,97,100,0.915,0.99
+0.5B + LoRA · prompt corto,lugar,100,100,0.963,1.0
+0.5B + LoRA · prompt corto,porcentaje,100,100,0.963,1.0
+0.5B + LoRA · prompt corto,comentario,100,100,0.963,1.0
+0.5B + LoRA · prompt corto,urgencia,100,100,0.963,1.0
